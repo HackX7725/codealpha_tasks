@@ -1,0 +1,12 @@
+node_modules/
+data/nova.db
+data/nova.db-wal
+data/nova.db-shm
+data/*.db
+data/*.db-*
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*

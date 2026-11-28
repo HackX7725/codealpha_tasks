@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Stride Fitness Band">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecfdf5"/>
+      <stop offset="1" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="58%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="360" r="300" fill="url(#glow)"/>
+  <circle cx="674" cy="136" r="118" fill="#ffffff" opacity=".26"/>
+  <circle cx="118" cy="692" r="150" fill="#ffffff" opacity=".2"/>
+  <ellipse cx="400" cy="664" rx="172" ry="24" fill="#1e293b" opacity=".09"/>
+
+  <rect x="350" y="112" width="100" height="238" rx="50" fill="#134e4a"/>
+  <rect x="350" y="452" width="100" height="230" rx="50" fill="#134e4a"/>
+  <circle cx="400" cy="552" r="10" fill="#0f766e" opacity=".8"/>
+  <circle cx="400" cy="594" r="10" fill="#0f766e" opacity=".8"/>
+  <circle cx="400" cy="636" r="10" fill="#0f766e" opacity=".8"/>
+
+  <rect x="292" y="272" width="216" height="276" rx="60" fill="url(#case)" stroke="#0f172a" stroke-width="8"/>
+  <rect x="316" y="296" width="168" height="208" rx="44" fill="url(#screen)"/>
+  <rect x="316" y="296" width="168" height="208" rx="44" fill="none" stroke="#34d399" stroke-width="3" opacity=".45"/>
+
+  <text x="400" y="386" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#f0fdf4">08:42</text>
+  <text x="400" y="418" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" fill="#a7f3d0" letter-spacing="1.4">TUE 3 NOV</text>
+
+  <path d="M376 458c0-8 7-14 14-9l10 8 10-8c7-5 14 1 14 9 0 12-14 21-24 28-10-7-24-16-24-28Z" fill="#6ee7b7"/>
+  <text x="438" y="472" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" fill="#d1fae5">72</text>
+
+  <rect x="506" y="348" width="16" height="56" rx="8" fill="#0f766e"/>
+
+  <path d="M604 320l5 16 16 5-16 5-5 16-5-16-16-5 16-5z" fill="#ffffff" opacity=".75"/>
+  <path d="M190 270l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#ffffff" opacity=".6"/>
+</svg>

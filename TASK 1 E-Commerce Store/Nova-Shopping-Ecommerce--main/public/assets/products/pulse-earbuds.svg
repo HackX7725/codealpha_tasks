@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Pulse Pro Earbuds">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff"/>
+      <stop offset=".55" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#bae6fd"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="58%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="360" r="300" fill="url(#glow)"/>
+  <circle cx="678" cy="128" r="120" fill="#ffffff" opacity=".24"/>
+  <circle cx="112" cy="694" r="150" fill="#ffffff" opacity=".2"/>
+  <ellipse cx="400" cy="666" rx="206" ry="26" fill="#1e293b" opacity=".08"/>
+
+  <path d="M284 342a38 38 0 0 1 76 0c0 25-11 39-25 47l-4 88a9 9 0 0 1-18 0l-4-88c-14-8-25-22-25-47Z" fill="#ffffff" stroke="#1e293b" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M440 342a38 38 0 0 1 76 0c0 25-11 39-25 47l-4 88a9 9 0 0 1-18 0l-4-88c-14-8-25-22-25-47Z" fill="#ffffff" stroke="#1e293b" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="322" cy="336" r="13" fill="#4f46e5"/>
+  <circle cx="478" cy="336" r="13" fill="#4f46e5"/>
+  <path d="M301 398h42" stroke="#c7d2fe" stroke-width="7" stroke-linecap="round"/>
+  <path d="M457 398h42" stroke="#c7d2fe" stroke-width="7" stroke-linecap="round"/>
+
+  <rect x="266" y="472" width="268" height="176" rx="70" fill="url(#case)" stroke="#1e293b" stroke-width="10"/>
+  <path d="M278 512h244" stroke="#cbd5e1" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="400" cy="602" r="9" fill="#4f46e5"/>
+  <path d="M300 622h200" stroke="#e2e8f0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M290 500c0 18 0 34 4 48" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+
+  <path d="M616 268l5 15 15 5-15 5-5 15-5-15-15-5 15-5z" fill="#ffffff" opacity=".75"/>
+  <path d="M180 560l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#ffffff" opacity=".65"/>
+</svg>

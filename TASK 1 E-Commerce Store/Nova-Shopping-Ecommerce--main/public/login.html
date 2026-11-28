@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign in — Nova</title>
+    <meta name="description" content="Sign in to your Nova account to check out and view your orders." />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script type="module" src="/js/login.js"></script>
+  </head>
+  <body data-page="login">
+    <div id="app-header"></div>
+
+    <main class="container page auth-page">
+      <div class="auth-layout">
+        <aside class="auth-aside">
+          <div>
+            <span class="eyebrow">Nova account</span>
+            <h1>Good things,<br />kept in one place.</h1>
+            <p>Sign in to check out, follow every order, and pick up right where you left off.</p>
+          </div>
+          <ul class="auth-points">
+            <li>
+              <span class="ap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m7.5 4.27 9 5.15" /><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" /><path d="m3.3 7 8.7 5 8.7-5" /><path d="M12 22V12" />
+                </svg>
+              </span>
+              Every order in one tidy history
+            </li>
+            <li>
+              <span class="ap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" />
+                </svg>
+              </span>
+              Passwords hashed, sessions protected
+            </li>
+            <li>
+              <span class="ap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z" /><path d="M5 3v4" /><path d="M19 17v4" /><path d="M3 5h4" /><path d="M17 19h4" />
+                </svg>
+              </span>
+              A faster route through checkout
+            </li>
+          </ul>
+        </aside>
+
+        <div class="auth-card">
+          <span class="eyebrow">Welcome back</span>
+          <h2>Sign in to Nova</h2>
+          <p>Your cart is saved on this device and will be waiting for you.</p>
+
+          <div class="form-alert" id="form-alert" role="alert" hidden></div>
+
+          <form class="auth-form" id="login-form" method="post" novalidate>
+            <label class="field">
+              <span class="field-label">Email</span>
+              <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              <span class="field-error" data-error-for="email"></span>
+            </label>
+            <label class="field">
+              <span class="field-label">Password</span>
+              <input name="password" type="password" autocomplete="current-password" placeholder="Your password" required />
+              <span class="field-error" data-error-for="password"></span>
+            </label>
+            <button class="btn btn-primary btn-block btn-lg" type="submit" id="submit">Sign in</button>
+          </form>
+
+          <p class="auth-switch">
+            New to Nova? <a href="/register.html" id="register-link">Create an account</a>
+          </p>
+
+          <div class="demo-box">
+            <strong>Demo account</strong><br />
+            <code>demo@nova.store</code> / <code>demo1234</code>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="app-footer"></div>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+  </body>
+</html>

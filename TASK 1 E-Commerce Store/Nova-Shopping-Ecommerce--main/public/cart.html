@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shopping cart — Nova</title>
+    <meta name="description" content="Review the items in your Nova cart before checking out." />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script type="module" src="/js/cart-page.js"></script>
+  </head>
+  <body data-page="cart">
+    <div id="app-header"></div>
+
+    <main class="container page">
+      <div class="page-head">
+        <span class="eyebrow">Your bag</span>
+        <h1>Shopping cart</h1>
+        <p id="cart-intro">Review your pieces, then head to checkout.</p>
+      </div>
+
+      <div id="cart-root">
+        <div class="skeleton-page" aria-hidden="true">
+          <div style="display: grid; gap: 18px">
+            <div class="skeleton skeleton-line w-40"></div>
+            <div class="skeleton" style="height: 108px; border-radius: 16px"></div>
+            <div class="skeleton" style="height: 108px; border-radius: 16px"></div>
+            <div class="skeleton" style="height: 108px; border-radius: 16px"></div>
+          </div>
+          <div class="skeleton" style="height: 300px; border-radius: 24px"></div>
+        </div>
+      </div>
+    </main>
+
+    <div id="app-footer"></div>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+  </body>
+</html>

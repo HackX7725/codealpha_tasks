@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Aurora Wireless Headphones">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#c7d2fe"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="58%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="360" r="305" fill="url(#glow)"/>
+  <circle cx="676" cy="132" r="122" fill="#ffffff" opacity=".22"/>
+  <circle cx="108" cy="700" r="158" fill="#ffffff" opacity=".16"/>
+  <ellipse cx="400" cy="650" rx="222" ry="28" fill="#1e293b" opacity=".08"/>
+
+  <path d="M238 432V372c0-118 72-198 162-198s162 80 162 198v60" fill="none" stroke="#1e293b" stroke-width="30" stroke-linecap="round"/>
+  <path d="M264 420V374c0-104 60-174 136-174s136 70 136 174v46" fill="none" stroke="#818cf8" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+
+  <rect x="206" y="390" width="44" height="154" rx="22" fill="#312e81"/>
+  <rect x="550" y="390" width="44" height="154" rx="22" fill="#312e81"/>
+
+  <rect x="196" y="392" width="122" height="222" rx="60" fill="url(#cup)" stroke="#312e81" stroke-width="10"/>
+  <rect x="482" y="392" width="122" height="222" rx="60" fill="url(#cup)" stroke="#312e81" stroke-width="10"/>
+
+  <rect x="224" y="420" width="66" height="166" rx="33" fill="#e0e7ff" opacity=".94"/>
+  <rect x="510" y="420" width="66" height="166" rx="33" fill="#e0e7ff" opacity=".94"/>
+
+  <path d="M236 434c0 42 2 94 9 132" fill="none" stroke="#a5b4fc" stroke-width="6" stroke-linecap="round"/>
+  <path d="M564 434c0 42-2 94-9 132" fill="none" stroke="#a5b4fc" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+
+  <circle cx="256" cy="592" r="8" fill="#a5f3fc"/>
+  <circle cx="544" cy="592" r="8" fill="#a5f3fc"/>
+  <path d="M596 236l6 18 18 6-18 6-6 18-6-18-18-6 18-6z" fill="#ffffff" opacity=".75"/>
+  <path d="M178 260l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#ffffff" opacity=".6"/>
+</svg>

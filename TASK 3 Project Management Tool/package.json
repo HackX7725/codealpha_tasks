@@ -1,0 +1,24 @@
+{
+  "name": "taskmanly-workspace",
+  "version": "1.0.0",
+  "description": "Taskmanly - Collaborative Project Management Platform (Trello/Asana Alternative)",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "start": "node server/src/index.js",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "trello",
+    "asana",
+    "kanban",
+    "gantt",
+    "taskmanly",
+    "collaboration",
+    "real-time",
+    "websockets"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+

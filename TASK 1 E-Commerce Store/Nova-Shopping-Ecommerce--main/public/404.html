@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found — Nova</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script type="module">
+      import { mountChrome } from '/js/ui.js';
+      mountChrome();
+    </script>
+  </head>
+  <body data-page="404">
+    <div id="app-header"></div>
+
+    <main class="container">
+      <div class="error-state" style="padding: 110px 24px">
+        <span class="error-code">404</span>
+        <h1>This page has wandered off</h1>
+        <p>The link may be old, or the page may have moved. The collection is still right where you left it.</p>
+        <a class="btn btn-primary" href="/index.html">Back to the shop</a>
+      </div>
+    </main>
+
+    <div id="app-footer"></div>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Drift Thermal Mug">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecfeff"/>
+      <stop offset="1" stop-color="#bae6fd"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="58%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#475569"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="360" r="300" fill="url(#glow)"/>
+  <circle cx="674" cy="136" r="120" fill="#ffffff" opacity=".26"/>
+  <circle cx="112" cy="696" r="152" fill="#ffffff" opacity=".2"/>
+  <ellipse cx="400" cy="656" rx="180" ry="26" fill="#1e293b" opacity=".09"/>
+
+  <path d="M492 358c88-8 100 156 8 168" fill="none" stroke="#1e293b" stroke-width="38" stroke-linecap="round"/>
+  <path d="M496 376c58-2 66 110 4 130" fill="none" stroke="#475569" stroke-width="10" stroke-linecap="round" opacity=".7"/>
+
+  <path d="M300 318h200l-14 288c-1 18-14 30-32 30H346c-18 0-31-12-32-30Z" fill="url(#body)"/>
+  <path d="M320 330h28l-10 286h-20Z" fill="#ffffff" opacity=".13"/>
+  <path d="M460 330h-18l8 286h20Z" fill="#000000" opacity=".18"/>
+
+  <rect x="286" y="278" width="228" height="52" rx="26" fill="url(#lid)" stroke="#94a3b8" stroke-width="4"/>
+  <rect x="362" y="256" width="76" height="34" rx="17" fill="#cbd5e1"/>
+  <rect x="382" y="262" width="36" height="12" rx="6" fill="#64748b"/>
+  <rect x="306" y="292" width="188" height="8" rx="4" fill="#ffffff" opacity=".7"/>
+
+  <path d="M352 232c-16-22 14-32 0-56" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".7"/>
+  <path d="M400 224c-18-26 16-36 0-64" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+  <path d="M448 232c-16-22 14-32 0-56" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".6"/>
+
+  <rect x="316" y="620" width="168" height="20" rx="10" fill="#0f172a"/>
+
+  <path d="M604 322l5 16 16 5-16 5-5 16-5-16-16-5 16-5z" fill="#ffffff" opacity=".75"/>
+  <path d="M196 402l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#ffffff" opacity=".6"/>
+</svg>

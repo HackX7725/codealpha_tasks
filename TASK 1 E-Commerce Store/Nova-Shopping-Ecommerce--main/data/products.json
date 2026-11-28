@@ -1,0 +1,230 @@
+[
+  {
+    "id": "aurora-headphones",
+    "name": "Aurora Wireless Headphones",
+    "category": "Audio",
+    "tagline": "Studio sound, all-day comfort.",
+    "description": "Aurora pairs plush memory-foam cushions with 40 mm titanium drivers for sound that feels close and personal. Adaptive noise cancellation softens the world around you, while a 38-hour battery keeps the music going through the longest weeks.",
+    "price": 189,
+    "rating": 4.8,
+    "reviews": 214,
+    "stock": 14,
+    "badge": "Best seller",
+    "image": "/assets/products/aurora-headphones.svg",
+    "features": [
+      "Adaptive noise cancellation with transparency mode",
+      "38-hour battery life, 10-minute quick charge",
+      "40 mm titanium-coated drivers",
+      "Bluetooth 5.3 with multipoint pairing"
+    ]
+  },
+  {
+    "id": "pulse-earbuds",
+    "name": "Pulse Pro Earbuds",
+    "category": "Audio",
+    "tagline": "Tiny buds, enormous detail.",
+    "description": "Pulse Pro packs a full soundstage into a pocket-sized case. Custom-fit silicone tips seal out noise, spatial audio places you in the room, and the pocketable case adds another twenty hours of listening.",
+    "price": 129,
+    "rating": 4.7,
+    "reviews": 389,
+    "stock": 32,
+    "badge": "New",
+    "image": "/assets/products/pulse-earbuds.svg",
+    "features": [
+      "Spatial audio with head tracking",
+      "8 hours playback, 28 hours with case",
+      "IPX5 sweat and splash resistance",
+      "Wireless charging case"
+    ]
+  },
+  {
+    "id": "ember-speaker",
+    "name": "Ember Portable Speaker",
+    "category": "Audio",
+    "tagline": "A campfire for your ears.",
+    "description": "Small enough for a backpack, loud enough for a backyard. Ember's passive bass radiator gives low notes real weight, and the woven shell shrugs off sand, spray, and unexpected rain.",
+    "price": 89,
+    "rating": 4.6,
+    "reviews": 152,
+    "stock": 21,
+    "badge": null,
+    "image": "/assets/products/ember-speaker.svg",
+    "features": [
+      "360° sound with passive bass radiator",
+      "IP67 waterproof and dustproof",
+      "18-hour battery with USB-C charging",
+      "Pair two for true stereo sound"
+    ]
+  },
+  {
+    "id": "vertex-watch",
+    "name": "Vertex Smartwatch",
+    "category": "Wearables",
+    "tagline": "Your day, at a glance.",
+    "description": "A crisp always-on display, ten-day battery, and a titanium case that gets better with wear. Vertex tracks movement, sleep, and recovery without demanding your attention.",
+    "price": 249,
+    "rating": 4.8,
+    "reviews": 176,
+    "stock": 9,
+    "badge": "Limited",
+    "image": "/assets/products/vertex-watch.svg",
+    "features": [
+      "Always-on 1.4\" AMOLED display",
+      "Up to 10 days of battery life",
+      "Titanium case with sapphire crystal",
+      "Sleep, recovery, and 40+ workout modes"
+    ]
+  },
+  {
+    "id": "stride-band",
+    "name": "Stride Fitness Band",
+    "category": "Wearables",
+    "tagline": "Move more, think less.",
+    "description": "Stride keeps the essentials and drops the noise: steps, heart rate, sleep, and gentle nudges to get up. It charges in under an hour and disappears on your wrist.",
+    "price": 79,
+    "rating": 4.5,
+    "reviews": 641,
+    "stock": 40,
+    "badge": null,
+    "image": "/assets/products/stride-band.svg",
+    "features": [
+      "14-day battery life",
+      "Continuous heart-rate monitoring",
+      "Sleep and stress insights",
+      "5 ATM water resistance"
+    ]
+  },
+  {
+    "id": "lumen-lamp",
+    "name": "Lumen Desk Lamp",
+    "category": "Home",
+    "tagline": "Light that flatters everything.",
+    "description": "Lumen's warm-to-cool LED array turns a desk into a place worth sitting. The weighted base stays put, the arm moves exactly where you want it, and the touch dimmer remembers your favorite level.",
+    "price": 64,
+    "rating": 4.7,
+    "reviews": 98,
+    "stock": 18,
+    "badge": null,
+    "image": "/assets/products/lumen-lamp.svg",
+    "features": [
+      "Adjustable 2700K–6500K color temperature",
+      "Flicker-free, eye-friendly LED panel",
+      "Touch dimmer with memory",
+      "USB-A charging port in the base"
+    ]
+  },
+  {
+    "id": "terra-planter",
+    "name": "Terra Ceramic Planter",
+    "category": "Home",
+    "tagline": "A little more green in the room.",
+    "description": "Hand-finished stoneware with a soft matte glaze and a hidden drainage tray. Terra is generous enough for a mature fern and simple enough to leave out on the table.",
+    "price": 38,
+    "rating": 4.6,
+    "reviews": 74,
+    "stock": 26,
+    "badge": null,
+    "image": "/assets/products/terra-planter.svg",
+    "features": [
+      "Hand-finished matte stoneware",
+      "Hidden drainage tray included",
+      "8\" diameter, fits 6\" nursery pots",
+      "Dishwasher-safe tray"
+    ]
+  },
+  {
+    "id": "drift-mug",
+    "name": "Drift Thermal Mug",
+    "category": "Home",
+    "tagline": "Still hot at 3 p.m.",
+    "description": "Double-walled stainless steel keeps coffee hot for twelve hours and iced drinks cold for twenty-four. The leakproof lid opens one-handed, and the tapered body fits nearly every cup holder.",
+    "price": 29,
+    "rating": 4.8,
+    "reviews": 512,
+    "stock": 55,
+    "badge": "Best seller",
+    "image": "/assets/products/drift-mug.svg",
+    "features": [
+      "12 hours hot, 24 hours cold",
+      "Leakproof one-handed lid",
+      "18/8 stainless steel, BPA-free",
+      "Fits standard cup holders"
+    ]
+  },
+  {
+    "id": "nomad-backpack",
+    "name": "Nomad Everyday Backpack",
+    "category": "Accessories",
+    "tagline": "Built for the long way home.",
+    "description": "An honest 22-liter pack with a padded 16\" laptop sleeve, weatherproof recycled shell, and just enough organization. The clamshell opening means you never have to dig.",
+    "price": 119,
+    "rating": 4.9,
+    "reviews": 303,
+    "stock": 12,
+    "badge": "Best seller",
+    "image": "/assets/products/nomad-backpack.svg",
+    "features": [
+      "22 L capacity with clamshell opening",
+      "Padded 16\" laptop sleeve",
+      "Weatherproof recycled 900D shell",
+      "Luggage pass-through strap"
+    ]
+  },
+  {
+    "id": "axis-keyboard",
+    "name": "Axis Mechanical Keyboard",
+    "category": "Accessories",
+    "tagline": "The sound of getting things done.",
+    "description": "A compact 75% layout with hot-swappable switches, gasket mounting, and a satisfyingly muted thock. Connect over USB-C, Bluetooth, or the bundled 2.4 GHz receiver.",
+    "price": 149,
+    "rating": 4.7,
+    "reviews": 187,
+    "stock": 16,
+    "badge": null,
+    "image": "/assets/products/axis-keyboard.svg",
+    "features": [
+      "75% hot-swappable layout",
+      "Gasket-mounted with sound-dampening foam",
+      "Tri-mode: USB-C, Bluetooth, 2.4 GHz",
+      "Per-key white backlighting"
+    ]
+  },
+  {
+    "id": "frame-sunglasses",
+    "name": "Frame Polarized Sunglasses",
+    "category": "Accessories",
+    "tagline": "Glare down, contrast up.",
+    "description": "Lightweight acetate frames with polarized lenses that cut glare without dulling color. Spring hinges keep them comfortable on long drives and longer afternoons.",
+    "price": 95,
+    "rating": 4.5,
+    "reviews": 66,
+    "stock": 8,
+    "badge": null,
+    "image": "/assets/products/frame-sunglasses.svg",
+    "features": [
+      "Polarized, UV400 lenses",
+      "Hand-polished acetate frame",
+      "Spring hinges for a flexible fit",
+      "Includes hard case and cloth"
+    ]
+  },
+  {
+    "id": "halo-camera",
+    "name": "Halo Instant Camera",
+    "category": "Accessories",
+    "tagline": "Prints in a minute, remembered for years.",
+    "description": "Point, shoot, and hold the result. Halo's bright ring flash flatters faces, the auto-exposure handles tricky light, and the selfie mirror helps you frame the shot.",
+    "price": 139,
+    "rating": 4.6,
+    "reviews": 121,
+    "stock": 11,
+    "badge": "New",
+    "image": "/assets/products/halo-camera.svg",
+    "features": [
+      "Ring flash with auto exposure",
+      "Selfie mirror and close-up lens",
+      "Rechargeable battery, USB-C",
+      "Prints 2.1 x 3.4\" instant film"
+    ]
+  }
+]

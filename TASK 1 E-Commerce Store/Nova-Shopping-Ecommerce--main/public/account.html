@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Your account — Nova</title>
+    <meta name="description" content="Your Nova account details and order history." />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script type="module" src="/js/account.js"></script>
+  </head>
+  <body data-page="account">
+    <div id="app-header"></div>
+
+    <main class="container page account-page">
+      <div class="page-head">
+        <span class="eyebrow">Your account</span>
+        <h1>Account overview</h1>
+        <p>Orders, details, and a shortcut back to the shop.</p>
+      </div>
+
+      <div class="account-layout">
+        <aside class="account-card" id="account-card" aria-label="Profile">
+          <div class="skeleton skeleton-line w-40" style="height: 66px; width: 66px; border-radius: 22px; margin-bottom: 16px"></div>
+          <div class="skeleton skeleton-line w-70" style="margin-bottom: 8px"></div>
+          <div class="skeleton skeleton-line w-40"></div>
+        </aside>
+
+        <section class="orders-panel" aria-labelledby="orders-title">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">History</span>
+              <h2 id="orders-title">Your orders</h2>
+            </div>
+            <a class="btn btn-secondary btn-sm" href="/index.html">Shop again</a>
+          </div>
+
+          <div id="orders-root">
+            <div class="skeleton" style="height: 120px; border-radius: 18px; margin-bottom: 14px" aria-hidden="true"></div>
+            <div class="skeleton" style="height: 120px; border-radius: 18px" aria-hidden="true"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="app-footer"></div>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Create an account — Nova</title>
+    <meta name="description" content="Create a Nova account to check out and track your orders." />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script type="module" src="/js/register.js"></script>
+  </head>
+  <body data-page="register">
+    <div id="app-header"></div>
+
+    <main class="container page auth-page">
+      <div class="auth-layout">
+        <aside class="auth-aside">
+          <div>
+            <span class="eyebrow">Join Nova</span>
+            <h1>Your everyday<br />essentials, sorted.</h1>
+            <p>Create an account for a quicker checkout and a clear record of everything you've ordered.</p>
+          </div>
+          <ul class="auth-points">
+            <li>
+              <span class="ap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m7.5 4.27 9 5.15" /><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" /><path d="m3.3 7 8.7 5 8.7-5" /><path d="M12 22V12" />
+                </svg>
+              </span>
+              A permanent home for your orders
+            </li>
+            <li>
+              <span class="ap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="11" x="3" y="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </span>
+              Secure password hashing with scrypt
+            </li>
+            <li>
+              <span class="ap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </span>
+              Nothing spare, nothing noisy
+            </li>
+          </ul>
+        </aside>
+
+        <div class="auth-card">
+          <span class="eyebrow">New account</span>
+          <h2>Create your account</h2>
+          <p>Takes a moment. Your cart will come with you.</p>
+
+          <div class="form-alert" id="form-alert" role="alert" hidden></div>
+
+          <form class="auth-form" id="register-form" method="post" novalidate>
+            <label class="field">
+              <span class="field-label">Full name</span>
+              <input name="name" type="text" autocomplete="name" placeholder="Alex Morgan" required />
+              <span class="field-error" data-error-for="name"></span>
+            </label>
+            <label class="field">
+              <span class="field-label">Email</span>
+              <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              <span class="field-error" data-error-for="email"></span>
+            </label>
+            <label class="field">
+              <span class="field-label">Password <span class="muted">(8+ characters)</span></span>
+              <input name="password" type="password" autocomplete="new-password" placeholder="Choose a password" required />
+              <span class="field-error" data-error-for="password"></span>
+            </label>
+            <label class="field">
+              <span class="field-label">Confirm password</span>
+              <input name="confirm" type="password" autocomplete="new-password" placeholder="Repeat your password" required />
+              <span class="field-error" data-error-for="confirm"></span>
+            </label>
+            <button class="btn btn-primary btn-block btn-lg" type="submit" id="submit">Create account</button>
+          </form>
+
+          <p class="auth-switch">
+            Already have an account? <a href="/login.html" id="login-link">Sign in</a>
+          </p>
+
+          <div class="demo-box">
+            This is a demo store. Create any account you like — an email is never sent.
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="app-footer"></div>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+  </body>
+</html>
